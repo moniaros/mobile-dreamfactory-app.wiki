@@ -3,10 +3,10 @@ Welcome to the mobile-dreamfactory-app wiki!
 
 This repo needs DreamFactory 1.x to work. However, according to the DreamFactory Community [forum](http://community.dreamfactory.com/t/is-the-dreamfactory-version-1-9-available-to-download-install/2281/2), "DreamFactory 1.x is officially end of life and no longer supported. The repos have been closed as well."
 
-If you know of a way to download DreamFactory 1.x, so as to try out this repo, or any other work arounds, or similar repo's or code that is available - integrating DreamFactory with MOBILE HYBRID code, please post it here and/or let `[svranch](https://github.com/svranch)` know. 
+If you know of a way to download DreamFactory 1.x, so as to try out this repo, or any other work arounds, or similar repo's or code that is available - integrating DreamFactory with MOBILE HYBRID code, please post it here and/or let [Svranch](https://github.com/svranch) know. 
 
 I also think it would be good to have links to any Hybrid Mobile code which integrates with DreamFactory or any other auto-backend auto-creator of server code type apps. (that was supposed to be funny, but real)
 
 (Perhaps this would be better posted  in Issues?  But how do we get an Issues tab?  Moniaros?)
 
-- [Svranch](https://github.com/svranch)
+from... [Svranch](https://github.com/svranch)
